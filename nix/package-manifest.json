@@ -8,17 +8,7 @@
   "binary": {
     "name": "gemini",
     "upstreamName": "gemini",
-    "entrypoint": "bundle/gemini.js",
-    "aliases": [
-      {
-        "name": "gmi",
-        "args": [
-          "--yolo",
-          "--sandbox",
-          "false"
-        ]
-      }
-    ]
+    "entrypoint": "bundle/gemini.js"
   },
   "meta": {
     "description": "Gemini CLI",
