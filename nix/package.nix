@@ -202,32 +202,6 @@ import { handleAutoUpdate } from './utils/handleAutoUpdate.js';"
     then licenseMap.${manifest.meta.licenseSpdx}
     else lib.licenses.unfree;
 
-  aliasSpecs = map (
-    alias:
-    if builtins.isString alias then
-      {
-        name = alias;
-        args = [ ];
-      }
-    else
-      alias
-  ) (manifest.binary.aliases or [ ]);
-
-  renderAliasArgs = args: lib.concatMapStringsSep " " lib.escapeShellArg args;
-
-  aliasOutputLinks = lib.concatMapStrings
-    (
-      alias:
-      ''
-        mkdir -p "${"$" + alias.name}/bin"
-        cat > "${"$" + alias.name}/bin/${alias.name}" <<EOF
-#!${lib.getExe bash}
-exec "$out/bin/${manifest.binary.name}" ${renderAliasArgs alias.args} "\$@"
-EOF
-        chmod +x "${"$" + alias.name}/bin/${alias.name}"
-      ''
-    )
-    aliasSpecs;
 
   basePackage = buildNpmPackage {
     pname = manifest.package.repo;
@@ -323,12 +297,11 @@ symlinkJoin {
   pname = manifest.binary.name;
   version = packageVersion;
   name = "${manifest.binary.name}-${packageVersion}";
-  outputs = [ "out" "policies" ] ++ map (alias: alias.name) aliasSpecs;
+  outputs = [ "out" "policies" ];
   paths = [ basePackage basePackage.policies ];
   postBuild = ''
     mkdir -p "$policies"
     cp -rL "${basePackage.policies}/." "$policies/"
-    ${aliasOutputLinks}
   '';
   meta = basePackage.meta;
 }
