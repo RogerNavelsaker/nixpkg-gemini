@@ -23,11 +23,11 @@
       flake = false;
     };
     gemini-cli-nightly-src = {
-      url = "github:google-gemini/gemini-cli/v0.73.0-nightly.20261207.g8ba1fdb29";
+      url = "github:google-gemini/gemini-cli/v0.73.0-nightly.20261208.g1de1add13";
       flake = false;
     };
     gemini-cli-stable-src = {
-      url = "github:google-gemini/gemini-cli/v0.72.0";
+      url = "github:google-gemini/gemini-cli/v0.72.1";
       flake = false;
     };
   };
@@ -45,9 +45,9 @@
       });
 
       npmDepsHashes = {
-        stable = "sha256-COH6CMNtKZ3c309MKtRZ8bxcSvARArffi7UFD30RfRk=";
+        stable = "sha256-HcGtm/TiKZw4NKKI6E84dsKNaiGXOkJMpGbV3GPo1qs=";
         main = "sha256-79vy/5ySH24sK9JL7x7F3wHTsyyl5BGmgs7GW5iwC1E=";
-        nightly = "sha256-MLXZGYpFtVcwmGbckYEkzrMTEhtYBTkj26aFY0akoYI=";
+        nightly = "sha256-KgMlDAsdFagZW7VTtMlKoHj9xC3/b9xSVN0Ax9XFtZc=";
       };
     in {
       packages = forAllSystems ({ pkgs }: {
