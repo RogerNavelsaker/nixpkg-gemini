@@ -3,11 +3,11 @@
     "gemini-cli-main-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796693163,
-        "narHash": "sha256-r1IbbSY84iA+Smtp6ifR9CdhileyjMoMP1vDwsSTS8Y=",
+        "lastModified": 1796857511,
+        "narHash": "sha256-w1HcCeu03fHg/U1XHtFmJ2AoCmg+/fisj+b/Pos4Gs4=",
         "owner": "google-gemini",
         "repo": "gemini-cli",
-        "rev": "47337ee168e88a99efc7a3f88fefcb539156d9e6",
+        "rev": "35ffa2f5c33482848418bda71b8e3585b93d2d6b",
         "type": "github"
       },
       "original": {
@@ -20,16 +20,16 @@
     "gemini-cli-nightly-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796779096,
-        "narHash": "sha256-qj2ASprA1PBIZdBj/NSqsqgG0H0jcfjVaPhKvSUGGfs=",
+        "lastModified": 1796865499,
+        "narHash": "sha256-BxlcOb7FeEFcObXur9LCgjnGF+vlXFc9TyEwYphEerg=",
         "owner": "google-gemini",
         "repo": "gemini-cli",
-        "rev": "77e6706127e1c41dc55f68002ae0ca562e13643d",
+        "rev": "3a4fc34560e424edee5f93537246a79babc444c8",
         "type": "github"
       },
       "original": {
         "owner": "google-gemini",
-        "ref": "v0.73.0-nightly.20261209.g47337ee16",
+        "ref": "v0.75.0-nightly.20261210.g35ffa2f5c",
         "repo": "gemini-cli",
         "type": "github"
       }
