@@ -3,11 +3,11 @@
     "gemini-cli-main-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797027098,
-        "narHash": "sha256-AWTpm9QlgmL8VtMaSqayk/8fszLjnrJPccZUbARSVWw=",
+        "lastModified": 1797137601,
+        "narHash": "sha256-nh+gtae7TmW/OooVs658F7krkt8D7oKus2fRx0gtULc=",
         "owner": "google-gemini",
         "repo": "gemini-cli",
-        "rev": "2ecf9dce45c43d3277b417a482ec70965cc66203",
+        "rev": "1ae374fd57f77d95d0860c506b7e0c235cc0e085",
         "type": "github"
       },
       "original": {
