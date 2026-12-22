@@ -46,7 +46,7 @@
 
       npmDepsHashes = {
         stable = "sha256-d6CA7wgx2gxMcdw1KQnEjsSMOkLNQcFnswtW+MyH+Ok=";
-        main = "sha256-wmzxTuDpXy6+Lc4NFb22Qug3I+Rk9gzQE9iUVqhGmS0=";
+        main = "sha256-+rEyKXR13oqzwQNOYK3ZxEWemQQvxUjPT4L4Y6uVovk=";
         nightly = "sha256-SRzLMxFzI78+Ojd9bUFvpZL9dHEFIspYfi9Dqq3vTos=";
       };
     in {
