@@ -20,16 +20,16 @@
     "gemini-cli-nightly-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798674585,
-        "narHash": "sha256-rUIf/feJFJifl7AG/r6449InBJv1OmunZ1Wh7CP5Gwo=",
+        "lastModified": 1798767195,
+        "narHash": "sha256-Gr0gvRW8jKCx4TB+VLVRhVFbJ5SZY8Ia+MrbqZTb0qk=",
         "owner": "google-gemini",
         "repo": "gemini-cli",
-        "rev": "00d49bae856eb7a2d3b722ec0830fce3f00dac5c",
+        "rev": "3aba97f4790eacf367acae8de56f26790f29efb1",
         "type": "github"
       },
       "original": {
         "owner": "google-gemini",
-        "ref": "v0.76.0-nightly.20261230.g4b0312ccb",
+        "ref": "v0.76.0-nightly.20270101.g4b0312ccb",
         "repo": "gemini-cli",
         "type": "github"
       }
